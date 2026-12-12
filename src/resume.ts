@@ -11,7 +11,7 @@ export const copy = {
   es: {
     skip: 'Saltar al contenido', nav: 'Secciones del CV', print: 'Imprimir CV',
     light: 'Activar tema claro', dark: 'Activar tema oscuro', language: 'Cambiar a inglés',
-    intro: 'Ingeniero en Informática con experiencia en desarrollo de software y gestión de datos. Busca especializarse en inteligencia artificial y profundizar en arquitectura cloud.',
+    intro: 'Ingeniero en Informática con experiencia en desarrollo de software y gestión de datos, interesado en especializarse en inteligencia artificial y profundizar en arquitectura cloud.',
     experience: 'Experiencia', tech: 'Tecnologías', education: 'Formación', courses: 'Cursos y certificaciones',
     more: 'Más responsabilidades', less: 'Menos detalles', ratings: 'Autoevaluación de competencias',
     degree: 'Ingeniero en Informática', institute: 'Instituto Profesional Duoc UC',
@@ -21,7 +21,7 @@ export const copy = {
   en: {
     skip: 'Skip to content', nav: 'CV sections', print: 'Print CV',
     light: 'Switch to light mode', dark: 'Switch to dark mode', language: 'Switch to Spanish',
-    intro: 'Computer engineer with experience in software development and data management. Aims to specialize in artificial intelligence and build expertise in cloud architecture.',
+    intro: 'Computer engineer with experience in software development and data management, interested in specializing in artificial intelligence and building expertise in cloud architecture.',
     experience: 'Experience', tech: 'Technologies', education: 'Education', courses: 'Courses and certificates',
     more: 'More responsibilities', less: 'Fewer details', ratings: 'Skills self-assessment',
     degree: 'Computer Engineering', institute: 'Duoc UC Professional Institute',
