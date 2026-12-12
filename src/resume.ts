@@ -11,7 +11,7 @@ export const copy = {
   es: {
     skip: 'Saltar al contenido', nav: 'Secciones del CV', print: 'Imprimir CV',
     light: 'Activar tema claro', dark: 'Activar tema oscuro', language: 'Cambiar a inglés',
-    intro: 'Ingeniero en Informática. Desarrollo aplicaciones GIS, creo servicios backend y automatizo flujos de datos. Me interesa diseñar arquitecturas cloud.',
+    intro: 'Ingeniero en Informática con experiencia en desarrollo de software y gestión de datos. Busca especializarse en inteligencia artificial y profundizar en arquitectura cloud.',
     experience: 'Experiencia', tech: 'Tecnologías', education: 'Formación', courses: 'Cursos y certificaciones',
     more: 'Más responsabilidades', less: 'Menos detalles', ratings: 'Autoevaluación de competencias',
     degree: 'Ingeniero en Informática', institute: 'Instituto Profesional Duoc UC',
@@ -21,7 +21,7 @@ export const copy = {
   en: {
     skip: 'Skip to content', nav: 'CV sections', print: 'Print CV',
     light: 'Switch to light mode', dark: 'Switch to dark mode', language: 'Switch to Spanish',
-    intro: 'Computer engineer building GIS applications and backend services. I automate data pipelines and have a particular interest in cloud architecture.',
+    intro: 'Computer engineer with experience in software development and data management. Aims to specialize in artificial intelligence and build expertise in cloud architecture.',
     experience: 'Experience', tech: 'Technologies', education: 'Education', courses: 'Courses and certificates',
     more: 'More responsibilities', less: 'Fewer details', ratings: 'Skills self-assessment',
     degree: 'Computer Engineering', institute: 'Duoc UC Professional Institute',
@@ -40,6 +40,8 @@ type Job = {
   details: string[]
 }
 
+const gisTools = 'Esri ArcGIS Pro, ArcGIS Enterprise, ArcGIS Online, ArcPy, Arcade, TomTom'
+
 export const jobs: Record<Language, Job[]> = {
   es: [
     {
@@ -55,6 +57,7 @@ export const jobs: Record<Language, Job[]> = {
         'Desarrollé y mantuve aplicaciones GIS para Metrogas e IGEA. En Metrogas integré TomTom para seguir en tiempo real los vehículos asignados a órdenes de servicio.',
         'Creé paneles en ArcGIS y preparé capas y vistas con Python, Arcade y SQL. Automaticé la limpieza de registros con SQL Server y Python en Metrogas, y con Bash en servidores Linux locales de IGEA.',
         'También trabajé con JavaScript, .NET Framework y HTML en Metrogas, y con Java, PostgreSQL y JDBC 8 en IGEA.',
+        `Conocimientos de GIS · ${gisTools}`,
       ],
     },
     {
@@ -93,6 +96,7 @@ export const jobs: Record<Language, Job[]> = {
         'Built and maintained GIS applications for Metrogas and IGEA. Integrated TomTom at Metrogas to track vehicles assigned to service orders in real time.',
         'Built ArcGIS dashboards and prepared layers and views with Python, Arcade and SQL. Automated log cleanup with SQL Server and Python at Metrogas and with Bash on local Linux servers at IGEA.',
         'Also worked with JavaScript, .NET Framework and HTML at Metrogas, and Java, PostgreSQL and JDBC 8 at IGEA.',
+        `GIS skills · ${gisTools}`,
       ],
     },
     {
@@ -133,11 +137,10 @@ export const projects = [
 ]
 
 export const technologies = [
-  { es: 'Sistemas GIS', en: 'GIS', tools: 'Esri ArcGIS Pro, ArcGIS Enterprise, ArcGIS Online, ArcPy, Arcade, TomTom' },
-  { es: 'Cloud y servidores', en: 'Cloud and servers', tools: 'Microsoft Azure, Google Cloud (GCP), AWS, Oracle Cloud (OCI), IIS, Linux' },
   { es: 'Desarrollo', en: 'Development', tools: 'Python, Java, JavaScript, TypeScript, CoffeeScript, PHP, HTML, .NET Framework, Vue.js, React, Angular, Node.js, Django, FastAPI, Uvicorn' },
   { es: 'Datos', en: 'Data', tools: 'PostgreSQL, MySQL, Microsoft SQL Server, MongoDB, BigQuery, Pub/Sub, Cloud Functions, Pandas, Matplotlib' },
   { es: 'IA y redes neuronales', en: 'AI and neural networks', tools: 'Machine learning, deep learning, NLP, data mining, TensorFlow, scikit-learn, Qdrant, OpenAI, Llama, prompt engineering' },
+  { es: 'Cloud y servidores', en: 'Cloud and servers', tools: 'Microsoft Azure, Google Cloud (GCP), AWS, Oracle Cloud (OCI), IIS, Linux' },
   { es: 'Herramientas y scripts', en: 'Tools and scripting', tools: 'Git, GitHub, Jira, VS Code, Jupyter Notebook, Bash, Shell Script (.sh), Batch Script (.bat)' },
 ]
 
