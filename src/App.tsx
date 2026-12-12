@@ -27,10 +27,6 @@ function Disclosure({ id, label, closeLabel, context, children }: {
   )
 }
 
-function Heading({ children, number }: { children: ReactNode; number: string }) {
-  return <h2><span aria-hidden="true">{number}</span>{children}</h2>
-}
-
 function ProfileLink({ href, children }: { href: string; children: ReactNode }) {
   return (
     <a className="profile-link" href={href} target="_blank" rel="noopener noreferrer">
@@ -69,7 +65,7 @@ function Experience({ lang }: { lang: Language }) {
   const t = copy[lang]
   return (
     <section id="experiencia" tabIndex={-1}>
-      <Heading number="01">{t.experience}</Heading>
+      <h2>{t.experience}</h2>
       <div className="timeline">
         {jobs[lang].map(job => (
           <article key={job.id}>
@@ -102,7 +98,7 @@ function Skills({ lang }: { lang: Language }) {
   const t = copy[lang]
   return (
     <section id="tecnologias" tabIndex={-1}>
-      <Heading number="02">{t.tech}</Heading>
+      <h2>{t.tech}</h2>
       <dl className="skills">
         {technologies.map(group => (
           <div key={group.en}>
@@ -127,7 +123,7 @@ function Education({ lang }: { lang: Language }) {
   return (
     <>
       <section id="formacion" tabIndex={-1}>
-        <Heading number="03">{t.education}</Heading>
+        <h2>{t.education}</h2>
         <div className="degree">
           <p className="period">Mar 2019 – Nov 2022</p>
           <div>
@@ -148,7 +144,7 @@ function Education({ lang }: { lang: Language }) {
         ))}
       </section>
       <section id="cursos" tabIndex={-1}>
-        <Heading number="04">{t.courses}</Heading>
+        <h2>{t.courses}</h2>
         <ul className="credentials">
           {credentials.map(item => (
             <li key={item.en}>
